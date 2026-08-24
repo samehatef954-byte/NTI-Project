@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <section class="banner">
+  <img src="./images/227aff54dfc856fb9007b5c00e2c30ed1519c7d1.jpg" alt="bg" class="bg">
+  <div class="nav">
+    
+    <a href="#" class="home"><i class="fa-solid fa-house"></i> Shopping Cart </a>
+    <span class="arrow">›</span>
+
+    <span class="active">Checkout</span>    
+    
+  </div>
+</section>
+
+
+
+<section class="checkout">
+  <div class="wrap">
+    
+
+    <form class="bill-form">
+      <h3>Billing Information</h3>
+
+      <div class="row c3">
+        <div class="field">
+          <label>First name</label>
+          <input type="text" placeholder="Your first name">
+        </div>
+        <div class="field">
+          <label>Last name</label>
+          <input type="text" placeholder="Your last name">
+        </div>
+        <div class="field">
+          <label>Company Name (optional)</label>
+          <input type="text" placeholder="Company name">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Street Address</label>
+        <input type="text" placeholder="Email">
+      </div>
+
+      <div class="row c3">
+        <div class="field">
+          <label>Country / Region</label>
+          <select>
+            <option>Select</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>States</label>
+          <select>
+            <option>Selects</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Zip Code</label>
+          <input type="text" placeholder="Zip Code">
+        </div>
+      </div>
+
+      <div class="row c2">
+        <div class="field">
+          <label>Email</label>
+          <input type="email" placeholder="Email Address">
+        </div>
+        <div class="field">
+          <label>Phone</label>
+          <input type="tel" placeholder="Phone number">
+        </div>
+      </div>
+
+      <label class="chk-box">
+        <input type="checkbox">
+        <span>Ship to a different address</span>
+      </label>
+
+      <hr class="line">
+
+      <h3>Additional Info</h3>
+      <div class="field">
+        <label>Order Notes (Optional)</label>
+        <textarea placeholder="Notes about your order, e.g. special notes for delivery"></textarea>
+      </div>
+    </form>
+
+    
+    <aside class="summary">
+      <h3>Order Summery</h3>
+
+      <div class="prod-list">
+        <div class="prod">
+          <img src="./images/cc70c1f63d810c5dc228a262f86fa0b09a4cbf2a.jpg" alt="prod">
+          <span class="p-name">Green Capsicum x5</span>
+          <b class="p-price">$70.00</b>
+        </div>
+        <div class="prod">
+          <img src="./images/b963aebdd76fcf5d782e5968c110d3a0c13e74ea.jpg" alt="prod">
+          <span class="p-name">Red Capsicum x1</span>
+          <b class="p-price">$14.00</b>
+        </div>
+      </div>
+
+      <div class="calc-row">
+        <span>Subtotal:</span>
+        <b>$84.00</b>
+      </div>
+      <div class="calc-row">
+        <span>Shipping:</span>
+        <b>Free</b>
+      </div>
+      <div class="calc-row total">
+        <span>Total:</span>
+        <b>$84.00</b>
+      </div>
+
+      <h4>Payment Method</h4>
+      <div class="pay-opts">
+        <label><input type="radio" name="pay" checked> Cash on Delivery</label>
+        <label><input type="radio" name="pay"> Paypal</label>
+        <label><input type="radio" name="pay"> Amazon Pay</label>
+      </div>
+
+      <button class="order-btn">Place Order</button>
+    </aside>
+
+  </div>
+</section>
+    
+</body>
+</html>
